@@ -50,11 +50,12 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://github.com/octocat.png" width="60" height="60" alt="Zahra Hanafi" /></td>
+    <td align="center"><a href="https://github.com/zarhanif"><img src="https://github.com/zarhanif.png" width="60" height="60" alt="Zahra Hanafi" /></td>
     <td><b>Zahra Hanafi</b></td>
-    <td>Designer</td>
+    <td>Designer + SEO</td>
     <td>
-        ⍨
+        <a href="https://github.com/zarhanif">zarhanif ⌕</a>
+        <a href="https://t.me/zar_hanif">Telegram ⌕</a> 
     </td>
   </tr>
   <tr>

@@ -50,6 +50,17 @@
     </td>
   </tr>
   <tr>
+    <td align="center"><a href="https://github.com/moh3en1383"><img src="https://github.com/moh3en1383.png" width="60" height="60" alt="Mohsen Mofarah" /></a></td>
+    <td><b>Mohsen Mofarah</b></td>
+    <td>Back-End Laravel/PHP/Blade ● Vue</td>
+    <td>
+        <a href="https://github.com/moh3en1383">GitHub ⌕</a> 
+        <a href="https://moh3en1383.github.io">Site ⌕</a>
+        <a href="https://t.me/MohsenDevv">Telegram ⌕</a> 
+        <a href="https://instagram.com/mohseen__mh">Instagram ⌕</a>
+    </td>
+  </tr>
+  <tr>
     <td align="center"><a href="https://github.com/zarhanif"><img src="https://github.com/zarhanif.png" width="60" height="60" alt="Zahra Hanafi" /></td>
     <td><b>Zahra Hanafi</b></td>
     <td>Designer + SEO</td>
